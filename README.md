@@ -35,7 +35,9 @@ j'expérimente régulièrement ce que les modèles peuvent construire de leur pr
 
 ## 🌟 Projets en vedette
 
-### 🎮 [Ascension — Autels & Sortilèges](https://github.com/HeoliaGG/ascension-v2)
+### 🎮 Ascension — Autels & Sortilèges 🔒
+
+> *Dépôt privé — accès sur demande.*
 
 Jeu web **1v1 autoritaire** : migration d'un prototype hotseat vers une vraie plateforme online.
 Monorepo **TypeScript** (game-server, game UI) adossé à une plateforme **Laravel/MariaDB**
@@ -44,7 +46,9 @@ Développement 100 % conteneurisé via Docker Compose, staging déployé automat
 
 `TypeScript` `PHP` `Laravel` `Docker` `MariaDB`
 
-### 🎲 [Heolia — gestion de personnages pour JDR](https://github.com/HeoliaGG/Heolia-Laravel)
+### 🎲 Heolia — gestion de personnages pour JDR 🔒
+
+> *Dépôt privé — accès sur demande.*
 
 Application **Laravel** pour gérer un univers de jeu de rôle : personnages, races, ethnies,
 fiches, inventaires et équipements, administration du catalogue, imports CSV de compétences
