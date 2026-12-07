@@ -77,6 +77,24 @@ extraction de screenshots vidéo). Sous licence MIT.
 
 `Python` `FastAPI` `CLI` `MIT`
 
+### 🕵️ [Bail Out](https://ldjam.com/events/ludum-dare/58/bail-out) — Ludum Dare 58 🔒
+
+> *Dépôt privé (Ludum-Dare-58) — accès sur demande.*
+
+Vous n'êtes pas un voleur… techniquement. Incarnez un **huissier de justice** chargé de
+récupérer des objets saisis dans la maison de **Johnny Kash**, vieux ronchon qui déteste
+les visiteurs. Discrétion avant tout : ramassez un maximum d'objets de valeur tout en
+surveillant sa **jauge de colère**. Un objet pris dans son champ de vision et il s'énerve ;
+poussez la chose trop loin et il vous chase. À 100 % de rage, filez à votre voiture avant
+qu'il ne vous rattrape ! Un mélange d'**infiltration**, de **tension** et de **comédie
+absurde**, où la cupidité croise le mauvais caractère.
+
+**Crédits** — Dev : [Pierre-marie](https://github.com/pim103), Kazetheroth,
+[Lastuck](https://github.com/lastuck) · 3D Art : Lastuck · 2D Art : Kazetheroth, Lastuck ·
+Voix : Johnny (Kazetheroth), l'huissier (Pierre-Marie)
+
+**🎮 [Page Ludum Dare 58](https://ldjam.com/events/ludum-dare/58/bail-out)** · `C#` `Game jam`
+
 ---
 
 ## 📊 Stats GitHub
