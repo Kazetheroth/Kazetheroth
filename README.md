@@ -31,6 +31,12 @@ j'expérimente régulièrement ce que les modèles peuvent construire de leur pr
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
+## 🖥️ Homelab
+
+- **Serveur** : Dell PowerEdge T620
+- **GPU** : 2× NVIDIA RTX A5000 (24 Go) · 1× NVIDIA RTX A4000 (16 Go) · 1× NVIDIA RTX 3080 Ti (12 Go)
+- **VRAM totale** : 76 Go, pour l'inférence de modèles et les expérimentations IA en local
+
 ---
 
 ## 🌟 Projets en vedette
