@@ -107,9 +107,10 @@ Voix : Johnny (Kazetheroth), l'huissier (Pierre-Marie)
 
 <div align="center">
 
-![Stats GitHub de Kazetheroth](https://github-readme-stats.vercel.app/api?username=Kazetheroth&show_icons=true&hide_title=true&hide_border=true&count_private=true&include_all_commits=true)
+![Stats GitHub de Kazetheroth](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kazetheroth&theme=github_dark)
+![Langages les plus utilisés](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kazetheroth&theme=github_dark)
 
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Kazetheroth&layout=compact&hide_border=true)
+![Série de contributions](https://streak-stats.demolab.com?user=Kazetheroth&theme=github-dark-blue&hide_border=true)
 
 </div>
 
