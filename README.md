@@ -37,6 +37,56 @@ j'expérimente régulièrement ce que les modèles peuvent construire de leur pr
 - **GPU** : 2× NVIDIA RTX A5000 (24 Go) · 1× NVIDIA RTX A4000 (16 Go) · 1× NVIDIA RTX 3080 Ti (12 Go)
 - **VRAM totale** : 76 Go, pour l'inférence de modèles et les expérimentations IA en local
 
+### ⚡ Benchmarks LLM locaux sur 1× RTX A5000
+
+Vitesses de génération mesurées à cache chaud, une requête à la fois, sauf mention contraire.
+
+#### Qwen4-35B-A3B
+
+| Profil | Standard | Abliterated |
+| :--- | :--- | :--- |
+| Base | **~90 tok/s** | 62 à 82 tok/s |
+| `-1M` | 62 à 68 tok/s | 54 à 66 tok/s |
+| `-code` (code) | **128 à 139 tok/s** | **122 à 129 tok/s** |
+| `-code` (texte libre) | 95 tok/s | 97 tok/s |
+| `-vision` | 85 à 94 tok/s | 79 à 87 tok/s |
+| `-vision-1M` | 55 à 61 tok/s | 46 à 58 tok/s |
+| `-vision-code` (code) | 93 à 136 tok/s | 123 à 128 tok/s |
+| `-vision-code` (texte libre) | 63 tok/s | 95 tok/s |
+
+**Contexte long** (version standard) : 45,5 tok/s avec 457k tokens de contexte rempli sur le profil
+de base (512k), 44 tok/s avec 178k tokens sur le profil `-1M`.
+
+**Modèles** : [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) en `UD-IQ4_XS` ·
+[orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) en `Mix-33G`.
+Les profils `-vision` utilisent tous l'encodeur d'images `mmproj-BF16.gguf` d'unsloth.
+
+#### Muse Glimmer 1.5 30B
+
+| Profil | Code | Prose |
+| :--- | :--- | :--- |
+| Base (DFlash `n-max 7`) | ~100 tok/s | **~60 tok/s** |
+| `-code` (DFlash `n-max 15`) | **~145 tok/s** | ~51 tok/s |
+
+**Configuration** : décodage spéculatif avec drafter DFlash, vision activée, contexte de 512k tokens
+partagé entre 2 sessions simultanées, le tout dans ~23,7 Go de VRAM.
+
+**Modèle** : [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) en `UD-Q4_K_XL`,
+avec `mmproj` en `Q8_0` et drafter DFlash en `Q4_K_M`.
+
+#### NemoChonk-Nano-95B-A7B
+
+| Scénario | Génération |
+| :--- | :--- |
+| Une requête, cache chaud | **50 à 57 tok/s** (max. 61,7) |
+| Profil `-vision` | 43 à 49 tok/s |
+| Prompt de 13k tokens | 39,6 tok/s (lecture du prompt : 883 tok/s, soit 15 s) |
+| Deux requêtes simultanées | 35 à 40 tok/s chacune |
+| Juste après chargement | 9 à 15 tok/s au début |
+
+**Modèle** : [AtomicChat/NemoChonk-Nano-95B-A7B-GGUF](https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF) en `Q3_K_M`.
+Le profil `-vision` ajoute l'encodeur d'images `mmproj` en BF16.
+
 ---
 
 ## 🌟 Projets en vedette
