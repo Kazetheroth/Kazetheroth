@@ -113,6 +113,22 @@ et de sorts, salons de jeu et composants de séance en ligne. Environnement Dock
 
 `PHP` `Laravel` `Blade` `MySQL`
 
+### 🤖 Lilith — assistante IA 3D de bureau 🔒
+
+> *Dépôt privé (ai-assistant) — accès sur demande.*
+
+Une assistante en 3D qui vit sur le bureau de **Windows** : on dit « Hé Lilith », elle apparaît
+dans une fenêtre transparente et répond à voix haute, en français. Un orchestrateur **Python**
+relie l'avatar (**Electron**, three-vrm), l'écoute (Whisper) et la voix (Pocket TTS), qui tournent
+toutes deux en local, et les modèles de langage, **en ligne ou en local** au choix.
+
+- **Agir** : recherche web, navigation, mails Gmail et Outlook, documents, rappels, dépannage du PC
+- **Garder le contrôle** : un « oui » est demandé avant d'acheter, d'envoyer, de publier ou de
+  supprimer, et elle ne remplit jamais un mot de passe
+- **Vivre sa vie** : elle garde des souvenirs et choisit elle-même ses gestes et ses tenues
+
+`Python` `JavaScript` `Electron` `Three.js` `Go` `LLM`
+
 ### 🧱 [MineCraft Web — clone voxel jouable](https://github.com/Kazetheroth/qwen4-minecraft-clone)
 
 Clone jouable de Minecraft tenant dans **un seul fichier `index.html`** (~1 260 lignes),
