@@ -115,7 +115,7 @@ et de sorts, salons de jeu et composants de séance en ligne. Environnement Dock
 
 ### 🤖 Lilith — assistante IA 3D de bureau 🔒
 
-> *Dépôt privé (ai-assistant) — accès sur demande.*
+> *Dépôt privé — accès sur demande.*
 
 Une assistante en 3D qui vit sur le bureau de **Windows** : on dit « Hé Lilith », elle apparaît
 dans une fenêtre transparente et répond à voix haute, en français. Un orchestrateur **Python**
