@@ -1,5 +1,7 @@
 <div align="center">
 
+**Français** · [English](https://github.com/Kazetheroth/Kazetheroth/blob/main/README.en.md)
+
 # Medhi FOULGOC
 
 **Développeur · Fondateur de [@forgesoftware-fs](https://github.com/forgesoftware-fs) & [@HeoliaGG](https://github.com/HeoliaGG)**
